@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Bento grid</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    body{
+      min-height: 100vh;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      display: grid;
+      place-content: center;
+      background-color: ghostwhite;
+    }
+    .container{
+      width:1000px;
+      height: 800px;
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-template-rows: repeat(10, 1fr);
+      gap: 20px;
+    }
+    .box-1{
+      background-color: hsl(31, 66%, 93%);
+      grid-column: 1/2;
+      grid-row: 1/6;
+      border-radius: 10px;
+    }
+    .box-2{
+      border-radius: 10px;
+      background-color: hsl(256, 67%, 59%);
+      grid-column: 2/4;
+      grid-row: 1/5;
+    }
+    .box-3{
+      border-radius: 10px;
+      background-color: hsl(254, 88%, 90%);
+      grid-column: 4/5;
+      grid-row: 1/8;
+      overflow: hidden;
+    }
+    .box-4{
+      border-radius: 10px;
+      background-color: hsl(39, 100%, 71%);
+      grid-column: 1/2;
+      grid-row: 6/11;
+      padding: 10px
+    }
+    .box-5{
+      border-radius: 10px;
+      background-color: white;
+      grid-column: 2/3;
+      grid-row: 5/8;
+      overflow: hidden;
+      padding: 10px;
+    }
+    .box-6{
+      border-radius: 10px;
+      background-color: hsl(39, 100%, 71%);
+      grid-column: 3/4;
+      grid-row: 5/8;
+      overflow: hidden;
+      padding: 10px;
+    }
+    .box-7{
+      border-radius: 10px;
+      background-color: white;
+      grid-column: 2/3;
+      grid-row: 8/11;
+      padding: 10px;
+    }
+    .box-8{
+      border-radius: 10px;
+      background-color: hsl(256, 67%, 59%);
+      grid-column: 3/5;
+      grid-row: 8/11;
+      display: flex;
+      align-items: center;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div style="padding: 20px; font-size: 25px;" class="box box-1">
+      <h2>Create and schedule content <i style="color: hsl(256, 67%, 59%);">quicker</i></h2>
+      <img src="assets/images/illustration-create-post.webp" width="200px">
+    </div>
+    <div class="box box-2">
+      <h1 style="font-size: 50px; padding: 20px; margin-left: 20px;">Social Media <span style="color: hsl(39, 100%, 71%);">10x</span> Faster with AI</h1>
+      <img style="margin-left: 140px; margin-top: -20px;" src="assets/images/illustration-five-stars.webp" width="200px">
+      <p style="margin-left: 150px; margin-top: -3px;">Over 4,000 5-star reviews</p>
+    </div>
+    <div class="box box-3">
+      <h2 style="font-size: 30px; margin-left: 20px;">Schedule to social media.</h2>
+      <img style="height: 300px; margin-left: 30px;" src="assets/images/illustration-schedule-posts.webp" width="300px">
+      <p style="font-size: 20px; padding: 20px;">Optimize post timings to publish content at the perfect time for your audience.</p>
+    </div>
+    <div class="box box-4">
+      <h2 style="font-size: 45px; margin-top: -2px;">Write your content using AI.</h2>
+      <img style="margin-top: -25px;" src="assets/images/illustration-ai-content.webp" width="200px">
+    </div>
+    <div class="box box-5">
+      <img src="assets/images/illustration-multiple-platforms.webp" width="300px">
+      <h2>Manage multiple accounts and platforms</h2>
+    </div>
+    <div class="box box-6">
+      <h2>Maintain a consistent posting schedule.</h2>
+      <img src="assets/images/illustration-consistent-schedule.webp" width="200px">
+    </div>
+    <div class="box box-7">
+      <h2 style="font-size: 50px;margin-top: -5px;">>56%</h2>
+      <p style="margin-top: -30px;">faster audience growth</p>
+      <img src="assets/images/illustration-audience-growth.webp" width="150px">
+    </div>
+    <div class="box box-8">
+      <img style="height: 200px;" src="assets/images/illustration-grow-followers.webp" width="200px">
+      <h2 style="font-size: 30px; color: white;">Grow followers with non-stop content.</h2>
+    </div>
+  </div>
+</body>
+</html>
+  
